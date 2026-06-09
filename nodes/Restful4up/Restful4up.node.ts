@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class Restful4up implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'restful4up',
+		displayName: 'Restful4up',
 		name: 'N8nDevRestful4up',
 		icon: { light: 'file:./restful4up.svg', dark: 'file:./restful4up.dark.svg' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'RESTful API 4 Unipacker',
-		defaults: { name: 'restful4up' },
+		defaults: { name: 'Restful4up' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

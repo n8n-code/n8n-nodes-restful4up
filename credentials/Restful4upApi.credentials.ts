@@ -8,7 +8,7 @@ import type {
 export class Restful4upApi implements ICredentialType {
 	name = 'N8nDevRestful4upApi';
 
-	displayName = 'restful4up API';
+	displayName = 'Restful4up API';
 
 	icon: Icon = { light: 'file:../nodes/Restful4up/restful4up.svg', dark: 'file:../nodes/Restful4up/restful4up.dark.svg' };
 
@@ -22,7 +22,7 @@ export class Restful4upApi implements ICredentialType {
 			default: 'http://restful4up.local',
 			required: true,
 			placeholder: 'http://restful4up.local',
-			description: 'The base URL of your restful4up API server',
+			description: 'The base URL of your Restful4up API server',
 		},
 		{
 			displayName: 'API Key',

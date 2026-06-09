@@ -53,9 +53,16 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Post apply yara rules, Head clean, Post emulation output, Post generate partial yara rule, Post unpack |
+<details>
+<summary><b>Default</b> (5 operations)</summary>
+
+- Post Apply Yara Rules
+- Head Clean
+- Post Emulation Output
+- Post Generate Partial Yara Rule
+- Post Unpack
+
+</details>
 
 ---
 
